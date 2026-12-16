@@ -14,9 +14,13 @@ A text-based adventure game developed back for a project in my first programming
 ### Running the game:
 
 1. Clone repostiory:
-   `git clone https://github.com/JustinValn/text-adventure-game.git`
+   ```bash
+   git clone https://github.com/JustinValn/text-adventure-game.git
+   ```
    
-2. Navigate to the projects' directory
+3. Navigate to the projects' directory
    
-3. Run the game:
-   `python textadventure.py`
+4. Run the game:
+   ```bash
+   python textadventure.py
+   ```
