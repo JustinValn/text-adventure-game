@@ -14,7 +14,9 @@ A text-based adventure game developed back for a project in my first programming
 ### Running the game:
 
 1. Clone repostiory:
-   `git clone https://github.com/JustinValn/verbose-sniffle.git`
+   `git clone https://github.com/JustinValn/text-adventure-game.git`
+   
 2. Navigate to the projects' directory
+   
 3. Run the game:
    `python textadventure.py`
